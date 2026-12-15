@@ -5,6 +5,10 @@ import           Hakyll
 
 
 --------------------------------------------------------------------------------
+
+root :: String
+root = "https://rishabhs1711.github.io/Website/"
+
 main :: IO ()
 main = hakyllWith config $ do
     match "images/*" $ do
@@ -62,11 +66,24 @@ main = hakyllWith config $ do
 
     match "templates/*" $ compile templateBodyCompiler
 
+    create ["sitemap.xml"] $ do
+        route idRoute
+        compile $ do
+            posts <- recentFirst =<< loadAll "posts/*"
+            singlePages <- loadAll (fromList ["about.rst", "contact.markdown", "CV.rst", "index.html"])
+            let pages = posts <> singlePages
+                sitemapCtx =
+                    constField "root" root <>
+                    listField "pages" postCtx (return pages)
+            makeItem ""
+                >>= loadAndApplyTemplate "templates/sitemap.xml" sitemapCtx
+
 
 --------------------------------------------------------------------------------
 postCtx :: Context String
 postCtx =
-    dateField "date" "%B %e, %Y" `mappend`
+    constField "root" root <>
+    dateField "date" "%B %e, %Y" <>
     defaultContext
 
 config :: Configuration
