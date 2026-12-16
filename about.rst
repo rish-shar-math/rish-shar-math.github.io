@@ -14,8 +14,3 @@ Before that I was at the `Chennai Mathematical Institute <https://www.cmi.ac.in/
 
 Apart from mathematics, I spend a lot of my time reading various kinds of fiction and non-fiction (should I add a reading list?), bouldering, biking, trying out new recipes or playing my flute (admittedly not as often as I would like to :P). 
 
-----
-Disclaimer:
-----
-The footnotes on this website are self updating daily quotes taken from `here <https://quoteslate.vercel.app/api/quotes/>`_. I do not take responsibility for the verity of any of these quotes 
-
