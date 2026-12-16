@@ -7,7 +7,7 @@ import           Hakyll
 --------------------------------------------------------------------------------
 
 root :: String
-root = "https://rishabhs1711.github.io/Website/"
+root = "https://rish-shar-math.github.io"
 
 main :: IO ()
 main = hakyllWith config $ do

@@ -8,62 +8,62 @@
   xmlns:video="http://www.google.com/schemas/sitemap-video/1.1"
 >
   <url>
-    <loc>https://rishabhs1711.github.io/Website/</loc>
+    <loc>https://rish-shar-math.github.io</loc>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
 
   <url>
-    <loc>https://rishabhs1711.github.io/Website//posts/2015-12-07-tu-quoque.html</loc>
+    <loc>https://rish-shar-math.github.io/posts/2015-12-07-tu-quoque.html</loc>
     <lastmod>December  7, 2015</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://rishabhs1711.github.io/Website//posts/2015-11-28-carpe-diem.html</loc>
+    <loc>https://rish-shar-math.github.io/posts/2015-11-28-carpe-diem.html</loc>
     <lastmod>November 28, 2015</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://rishabhs1711.github.io/Website//posts/2015-10-07-rosa-rosa-rosam.html</loc>
+    <loc>https://rish-shar-math.github.io/posts/2015-10-07-rosa-rosa-rosam.html</loc>
     <lastmod>October  7, 2015</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://rishabhs1711.github.io/Website//posts/2015-08-12-spqr.html</loc>
+    <loc>https://rish-shar-math.github.io/posts/2015-08-12-spqr.html</loc>
     <lastmod>August 12, 2015</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://rishabhs1711.github.io/Website//CV.html</loc>
+    <loc>https://rish-shar-math.github.io/CV.html</loc>
     <lastmod></lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://rishabhs1711.github.io/Website//about.html</loc>
+    <loc>https://rish-shar-math.github.io/about.html</loc>
     <lastmod></lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://rishabhs1711.github.io/Website//contact.html</loc>
+    <loc>https://rish-shar-math.github.io/contact.html</loc>
     <lastmod></lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://rishabhs1711.github.io/Website//index.html</loc>
+    <loc>https://rish-shar-math.github.io/index.html</loc>
     <lastmod></lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
