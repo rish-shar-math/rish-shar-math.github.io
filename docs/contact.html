@@ -1,0 +1,107 @@
+<!doc type html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="x-ua-compatible" content="ie=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Rishabh Sharma</title>
+	
+	
+        <link rel="stylesheet" href="./css/default.css" />
+    </head>
+    <body>
+<div class="site-layout">
+      <!-- <header> -->
+            <!-- <div class="logo"> -->
+            <!--     <a href="/" class="avoidme">Rishabh Sharma</a> -->
+            <!-- </div> -->
+            <nav class="sidebar" aria-label="Main navigation">
+	      <h2>Rishabh Sharma</h2>
+              <ul>
+		<li><a href="./" class="avoidme">Home</a></li>
+                <li><a href="./about.html" class="avoidme">About</a></li>
+		<li><a href="./CV.html" class="avoidme">CV</a></li>
+                <li><a href="./contact.html" class="avoidme">Contact</a></li>
+                <li><a href="./archive.html" class="avoidme">Posts</a></li>
+		</ul>
+	    </nav>
+        <!-- </header> -->
+
+        <main role="main" class="content">
+            <h1>Contact</h1>
+            <table style="width:6%;">
+<colgroup>
+<col style="width: 6%" />
+</colgroup>
+<thead>
+<tr>
+<th>Office</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://www.uni-regensburg.de/mathematik">Fakultät für Mathematik</a>, M304</td>
+</tr>
+<tr>
+<td>You can navigate the university campus via <a href="https://urwalking.ur.de/navi/">UR Walking</a></td>
+</tr>
+<tr>
+<td>If you prefer not to meet in person but would still
+like to reach out to me, feel free to email me at:</td>
+</tr>
+</tbody>
+</table>
+<h2 id="email">Email</h2>
+<p>Rishabh “dot” Sharma “at” mathematik “dot” uni-regensburg “dot” de</p>
+        </main>
+</div>
+
+<footer class="foot">
+  <section class="daily-fact" aria-labelledby="fact-heading">
+  <blockquote>
+    <p id="fact-text">Loading quote...</p>
+    <!-- <footer id="quote-author"></footer> -->
+  </blockquote>
+</section>
+        </footer>
+
+<script>
+  async function loadDailyQuote() {
+    const text = document.getElementById("fact-text");
+    //const author = document.getElementById("quote-author");
+
+    try {
+      const response = await fetch("https://api.api-ninjas.com/v1/factoftheday", {
+  headers: { 'X-Api-Key': 'uKGY3xuYUxKbUIoWyXO5nfyoSpVCRxrmZFBpZnIb' },
+});
+      if (!response.ok) {
+        throw new Error(`API request failed:`+response.status);
+      }
+	
+	const data = await response.json();
+	// const quotes = data.quotes;
+	
+	if (!Array.isArray(data) || data.length === 0) {
+        throw new Error("No quotes were returned");
+      }
+
+      // Count days since January 1, 1970 using UTC.
+      // const day = Math.floor(Date.now() / 86400000);
+
+      // Choose the same quote throughout that day.
+	//const quote = data[day % data.length];
+
+        text.textContent = "Daily fact: " + data[0].fact;
+	//author.textContent = `— ` + quote.author;
+    }
+	catch (error) {
+      text.textContent = "The daily quote is unavailable right now.";
+      //author.textContent = "";
+      console.error("Could not load the quote:", error);
+    }
+  }
+
+  loadDailyQuote();
+</script>
+    </body>
+</html>
